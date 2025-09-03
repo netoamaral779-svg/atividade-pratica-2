@@ -1,0 +1,10 @@
+body{
+    background-color: aqua;
+}
+
+h2 {
+    font-weight: 600;
+}
+#imagem {
+    border-radius: 50px;
+}
